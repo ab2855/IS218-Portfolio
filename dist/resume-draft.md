@@ -34,7 +34,7 @@ Wayne, NJ · July 2023–Present
 April 2026
 - Designed an HTML/CSS website focused on hair-care education, hair types and product recommendations.
 - Implemented organized code and responsive layouts for mobile and desktop use.
-- Project URL and independent accessibility checks are not supplied in this résumé.
+- Project: https://ab2855.github.io/CurlQuest/ · Source: https://github.com/ab2855/CurlQuest . Independent accessibility checks are not claimed.
 
 ## Leadership and activities
 ### Programs Chairperson — National Society of Black Engineers, NJIT Chapter

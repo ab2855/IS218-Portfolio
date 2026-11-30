@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-30",
+  "local_html_pages": 3,
+  "local_link_anchor_check": "passed",
+  "external_results": [
+    {
+      "url": "https://ab2855.github.io/CurlQuest/",
+      "status": 200,
+      "final_url": "https://ab2855.github.io/CurlQuest/"
+    },
+    {
+      "url": "https://ab2855.github.io/IS218-Game/",
+      "status": 200,
+      "final_url": "https://ab2855.github.io/IS218-Game/"
+    },
+    {
+      "url": "https://github.com/ab2855",
+      "status": 200,
+      "final_url": "https://github.com/ab2855"
+    },
+    {
+      "url": "https://github.com/ab2855/CurlQuest",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/CurlQuest"
+    },
+    {
+      "url": "https://github.com/ab2855/CurlQuest/blob/main/index.html",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/CurlQuest/blob/main/index.html"
+    },
+    {
+      "url": "https://github.com/ab2855/CurlQuest/commit/f0d0355781bb4e8cb07f495480509dd1f2eb5d16",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/CurlQuest/commit/f0d0355781bb4e8cb07f495480509dd1f2eb5d16"
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Game",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/IS218-Game"
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Game/blob/main/CHECKS.md",
+      "error": "HTTP Error 503: Service Unavailable",
+      "retry": {
+        "status": 200,
+        "final_url": "https://github.com/ab2855/IS218-Game/blob/main/CHECKS.md"
+      }
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Game/blob/main/PROJECT-RECORD.md",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/IS218-Game/blob/main/PROJECT-RECORD.md"
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Game/blob/main/docs/spec.html",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/IS218-Game/blob/main/docs/spec.html"
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Portfolio",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/IS218-Portfolio"
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Portfolio/blob/main/CHECKS.md#integrated-build--november-30",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/IS218-Portfolio/blob/main/CHECKS.md#integrated-build--november-30"
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Portfolio/blob/main/README.md",
+      "error": "HTTP Error 503: Service Unavailable",
+      "retry": {
+        "status": 200,
+        "final_url": "https://github.com/ab2855/IS218-Portfolio/blob/main/README.md"
+      }
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Portfolio/blob/main/README.md#integrated-build",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/IS218-Portfolio/blob/main/README.md#integrated-build"
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Portfolio/commit/493562f76d42572ee8f78fa7e5c74270af13e935",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/IS218-Portfolio/commit/493562f76d42572ee8f78fa7e5c74270af13e935"
+    },
+    {
+      "url": "https://github.com/ab2855/IS218-Portfolio/issues/2",
+      "status": 200,
+      "final_url": "https://github.com/ab2855/IS218-Portfolio/issues/2"
+    },
+    {
+      "url": "https://www.linkedin.com/in/ashleeborges/",
+      "error": "HTTP Error 999: Unknown"
+    }
+  ],
+  "limits": "HTTP requests, not human usability or authentication checks. Physical phone and LinkedIn manual check pending."
+}

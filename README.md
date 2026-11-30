@@ -1,11 +1,61 @@
 # Career Fieldnotes — Project Record
 
 **Owner:** Ashlee Borges · Information Systems major  
-**Course:** IS218–003 · Reviews 1–2  
-**Updated:** November 19, 2026  
-**Status:** Readable portfolio draft and two layouts created; résumé and LinkedIn updated; partner review pending.
+**Course:** IS218–003 · Portfolio checkpoints  
+**Updated:** November 30, 2026  
+**Status:** Integrated portfolio section created; group evidence, real-phone check and partner review pending.
 
 This README is the continuing public project record. Update this same file as decisions, feedback, changes, and verification accumulate. This record retains the Review 1 research and adds the Review 2 readable draft; a finished professional portfolio is not claimed. Full career reflection and personal eligibility circumstances stay in private Canvas.
+
+## Integrated Build
+
+**Updated:** November 30, 2026 · Portfolio checkpoint  
+**Direct submission link:** https://ab2855.github.io/IS218-Portfolio/#integrated-build
+
+- [Portfolio site / Integrated Build](https://ab2855.github.io/IS218-Portfolio/#integrated-build)
+- [Repository](https://github.com/ab2855/IS218-Portfolio)
+- [Relevant checkpoint issue #2](https://github.com/ab2855/IS218-Portfolio/issues/2)
+- [Current checks and limitations](CHECKS.md#integrated-build--november-30)
+- [Creative case study](https://ab2855.github.io/IS218-Portfolio/#panictype) · [Group status](https://ab2855.github.io/IS218-Portfolio/#group-project)
+- [Résumé](https://ab2855.github.io/IS218-Portfolio/resume.html)
+- [GitHub profile](https://github.com/ab2855) · [LinkedIn](https://www.linkedin.com/in/ashleeborges/)
+
+### What changed and why
+
+Added one direct Integrated Build section containing the site, repository and relevant check/review issue. Added CurlQuest as evidence of personal web work: the owner-supplied résumé describes the HTML/CSS project and the inspected repository source identifies Ashlee as developer. Linked the live project and source. Kept PanicType's current status as research/SPEC based on its reviewed repository; no implemented account-based game is claimed.
+
+The group case study is visibly incomplete: group name, team progress, site/repository and Ashlee's own feature/commit have not been supplied. This is not evidence that the group has not started. Requested that information; no contribution has been invented.
+
+### Reader, layout and wording
+
+Reader: an internship recruiter evaluating an Information Systems student's developing skills. The labels **Work**, **Résumé**, and **Profiles** make the expected tasks explicit. Summaries support scanning; expandable evidence sections describe decisions, personal contribution, assistance and limits. Burgundy preserves the owner's chosen identity. Text wraps at narrow widths and focus outlines help keyboard users.
+
+Option A (project cards) remains the working default; Option B (editorial list) uses the same content. A human preference result has not been established. No unsupported endorsement, measured impact or accessibility certification is claimed. Full career reflection stays private in Canvas.
+
+### What was actually checked
+
+Assistant checks on November 30:
+
+- Desktop Chrome: Tab reached the skip link; Enter skipped to main and Tab reached the work action with a visible focus outline.
+- Enter opened Work; Tab reached case-study disclosure and Enter expanded it. Keyboard tab order continued through creative, CurlQuest, group status and résumé; Enter opened the résumé.
+- Profiles anchor followed by Tab reached GitHub, then repository links and LinkedIn in order.
+- Narrow test: a desktop iframe with 390 CSS px outer width and 375 px usable content width. A, B and résumé each had scrollWidth = clientWidth = 375; CurlQuest expanded and remained readable. This is a phone-width browser check, **not** a physical phone test.
+- HTTP requests: CurlQuest, creative research and GitHub profile returned 200. LinkedIn returned 999 to the automated check, so destination content is not verified.
+- See CHECKS.md for local link/anchor results and exact remaining work.
+
+### What remains
+
+- Confirm group work details and individual contribution evidence.
+- Open on a real phone; record device/browser, tested tasks and observed result.
+- Manually open LinkedIn and confirm the intended profile.
+- Have a classmate run the task, then swap roles. Record actual feedback, owner response, accepted change and same-reviewer retry in issue #2. Issue remains open.
+- No cross-browser suite, full accessibility audit or screen-reader test is claimed.
+
+**Changed:** Added Integrated Build links, personal-contribution evidence, CurlQuest case study and visible group-work status.  
+**Checked:** Keyboard flow and phone-width rendering passed in desktop Chrome; project/profile link results and limits recorded.  
+**Next:** Supply group evidence, complete a physical-phone and LinkedIn check, then record classmate feedback and retry.
+
+---
 
 ## Review 2 — Readable portfolio draft
 

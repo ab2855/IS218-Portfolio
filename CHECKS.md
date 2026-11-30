@@ -44,3 +44,26 @@ record the actual task result in GitHub, then retry an accepted change.
 ## Résumé update — November 19
 
 Source: owner-supplied résumé PDF and LinkedIn URL. Education, dates, roles, skills, CurlQuest and activities transcribed with light wording edits. Public HTML and Markdown omit phone/email and do not publish the original PDF. Shared index contains the LinkedIn link for both layouts. Employment and skills not independently verified; LinkedIn destination and print/download behavior not tested. Earlier missing-detail entries describe the pre-update draft.
+
+## Integrated Build — November 30
+
+These checks apply to the Integrated Build update, not automatically to every previous revision.
+
+| Check | Actual result |
+| --- | --- |
+| Keyboard entry | Tab reached skip link; Enter moved to main; next Tab reached the work action. Visible burgundy/rose focus outline inspected. |
+| Keyboard case study | Enter opened Work; three Tabs reached first disclosure; Enter expanded it. Continued Tab order included creative project, CurlQuest, group status, and résumé. |
+| Keyboard résumé | Enter on Open résumé draft loaded resume.html. |
+| Profile tab order | From Profiles anchor, Tab reached GitHub; next three Tabs reached portfolio repository, creative repository and LinkedIn. |
+| Narrow layouts | Desktop iframe outer width 390 CSS px, usable width 375. A, B and résumé each measured clientWidth=scrollWidth=375. CurlQuest disclosure opened and text remained readable. |
+| Physical phone | **Not run.** Narrow iframe is not a phone/device test. Owner/classmate should record device, browser, task and result. |
+| CurlQuest live project | HTTP 200 on November 30. |
+| Creative research live site | HTTP 200 on November 30; no application implementation or game test inferred. |
+| GitHub profile | HTTP 200 on November 30. |
+| LinkedIn | Automated request returned HTTP 999. Link uses owner-supplied URL; destination not manually verified. |
+| Group case study | Required name, site/repository, progress and personal contribution not yet supplied. Clearly marked incomplete. |
+| Human review/retry | Pending in [issue #2](https://github.com/ab2855/IS218-Portfolio/issues/2). |
+| Endorsements/impact claims | No testimonials, audience-study results or measured impact added. Personal work attribution grounded in supplied résumé and inspected CurlQuest source. |
+
+Local file references, anchors and unique IDs passed across three HTML pages. [Exact external-link receipts](checks/integrated-build-2026-11-30.json) retain all statuses, including any transient 503 responses and a single retry. An HTTP 200 on a GitHub URL does not validate a Markdown heading that is added in this same revision. No full accessibility audit, assistive-technology session or cross-browser suite is claimed.
+
