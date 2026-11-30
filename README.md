@@ -231,3 +231,13 @@ The [GitHub Pages workflow](.github/workflows/pages.yml) publishes `dist/`. Sele
 ## Résumé and LinkedIn update — November 19
 
 Replaced draft placeholders using the owner-supplied résumé. Added LinkedIn to the shared portfolio content and résumé, so both layouts use the same profile link. Phone and email omitted from the public version; the original PDF was not uploaded to GitHub. Skills/employment are owner-provided, not independently verified. LinkedIn destination content/sign-in behavior is not checked. Partner review and retry remain pending.
+
+## Navigation feedback and link correction — November 30
+
+**Feedback reported by Ashlee:** the website is pretty, but there are many tabs to navigate through. This supplements the earlier design praise; reviewer identity and exact task steps were not supplied.
+
+**Accepted response:** keep burgundy, reduce the portfolio's five main navigation links to **Work / Résumé / Profiles**, add a **Project hub** action, and reduce career navigation to four focused links. The hub collects the site, repository, record, checks and review issue. Replace outdated career-page placeholders with real links to IS218-Portfolio, this continuing README, PanicType research and issue #2.
+
+**Group label:** changed to **Under construction**, at the owner's request. Descriptive text still says group implementation has not begun; no completed contribution or build is claimed.
+
+**Verification / next:** source links and labels checked; publication verified separately. Ask the same classmate to find a project, résumé and profile with the simplified navigation, record their observed result, then close a resolved issue only after their retry. No retry result is invented.

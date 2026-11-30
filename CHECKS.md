@@ -71,3 +71,7 @@ Local file references, anchors and unique IDs passed across three HTML pages. [E
 ## Owner clarification — November 30
 
 Group has not started; status wording updated accordingly. Classmate design praise recorded as owner-reported feedback without inventing a reviewer name, task result or retry. LinkedIn is already present in shared index and résumé; only manual destination verification remains open.
+
+## Navigation feedback and placeholder fix — November 30
+
+Accepted owner-reported classmate observation: design is pretty, but there are too many tabs. Portfolio primary links reduced from five to three; career links reduced to four; Project hub provides the checkpoint and documentation links. Outdated career-page placeholders replaced with the actual repository, existing README record, PanicType research and issue #2. Group label is Under construction; implementation remains unstarted. Same-reviewer retry remains pending. This copy/navigation update does not establish new physical-phone or usability results.
