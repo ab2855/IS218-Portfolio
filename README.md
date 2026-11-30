@@ -3,7 +3,7 @@
 **Owner:** Ashlee Borges · Information Systems major  
 **Course:** IS218–003 · Portfolio checkpoints  
 **Updated:** November 30, 2026  
-**Status:** Integrated portfolio section created; group evidence, real-phone check and partner review pending.
+**Status:** Integrated portfolio published; classmate design feedback recorded; group work not started; real-phone check and task-based reviewer retry pending.
 
 This README is the continuing public project record. Update this same file as decisions, feedback, changes, and verification accumulate. This record retains the Review 1 research and adds the Review 2 readable draft; a finished professional portfolio is not claimed. Full career reflection and personal eligibility circumstances stay in private Canvas.
 
@@ -24,13 +24,19 @@ This README is the continuing public project record. Update this same file as de
 
 Added one direct Integrated Build section containing the site, repository and relevant check/review issue. Added CurlQuest as evidence of personal web work: the owner-supplied résumé describes the HTML/CSS project and the inspected repository source identifies Ashlee as developer. Linked the live project and source. Kept PanicType's current status as research/SPEC based on its reviewed repository; no implemented account-based game is claimed.
 
-The group case study is visibly incomplete: group name, team progress, site/repository and Ashlee's own feature/commit have not been supplied. This is not evidence that the group has not started. Requested that information; no contribution has been invented.
+Ashlee confirmed that the group has not started working on its project. The group card now says **Not started**. No group implementation or personal contribution is claimed. Next: agree on scope and responsibilities, then add the repository, working project and personal commits as work develops.
 
 ### Reader, layout and wording
 
 Reader: an internship recruiter evaluating an Information Systems student's developing skills. The labels **Work**, **Résumé**, and **Profiles** make the expected tasks explicit. Summaries support scanning; expandable evidence sections describe decisions, personal contribution, assistance and limits. Burgundy preserves the owner's chosen identity. Text wraps at narrow widths and focus outlines help keyboard users.
 
 Option A (project cards) remains the working default; Option B (editorial list) uses the same content. A human preference result has not been established. No unsupported endorsement, measured impact or accessibility certification is claimed. Full career reflection stays private in Canvas.
+
+### Classmate design feedback and response
+
+Ashlee reported that a classmate loved the website’s design so far. This is a paraphrase of owner-reported feedback; reviewer identity, exact review date and task observations were not supplied. Response: retain the burgundy visual direction for now and continue checking clarity, keyboard navigation and mobile readability. No usability pass or reviewer retry is inferred from the compliment.
+
+LinkedIn was already included in the shared portfolio and résumé on November 19: https://www.linkedin.com/in/ashleeborges/ . The pending item is manual destination verification after the automated request returned 999, not adding the link.
 
 ### What was actually checked
 
@@ -45,7 +51,7 @@ Assistant checks on November 30:
 
 ### What remains
 
-- Confirm group work details and individual contribution evidence.
+- Begin group work and add the agreed scope, repository and individual contribution evidence as it becomes available.
 - Open on a real phone; record device/browser, tested tasks and observed result.
 - Manually open LinkedIn and confirm the intended profile.
 - Have a classmate run the task, then swap roles. Record actual feedback, owner response, accepted change and same-reviewer retry in issue #2. Issue remains open.
@@ -53,7 +59,7 @@ Assistant checks on November 30:
 
 **Changed:** Added Integrated Build links, personal-contribution evidence, CurlQuest case study and visible group-work status.  
 **Checked:** Keyboard flow and phone-width rendering passed in desktop Chrome; project/profile link results and limits recorded.  
-**Next:** Supply group evidence, complete a physical-phone and LinkedIn check, then record classmate feedback and retry.
+**Next:** Begin group work, complete a physical-phone and manual LinkedIn check, then record task-based classmate feedback and retry.
 
 ---
 

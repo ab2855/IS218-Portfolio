@@ -61,9 +61,13 @@ These checks apply to the Integrated Build update, not automatically to every pr
 | Creative research live site | HTTP 200 on November 30; no application implementation or game test inferred. |
 | GitHub profile | HTTP 200 on November 30. |
 | LinkedIn | Automated request returned HTTP 999. Link uses owner-supplied URL; destination not manually verified. |
-| Group case study | Required name, site/repository, progress and personal contribution not yet supplied. Clearly marked incomplete. |
-| Human review/retry | Pending in [issue #2](https://github.com/ab2855/IS218-Portfolio/issues/2). |
+| Group case study | Ashlee confirmed that the group has not started. No implementation or personal group contribution claimed. |
+| Human review/retry | Owner reported that a classmate loved the current design. This is design-preference feedback, not a task-based usability result. Specific task review and retry pending in [issue #2](https://github.com/ab2855/IS218-Portfolio/issues/2). |
 | Endorsements/impact claims | No testimonials, audience-study results or measured impact added. Personal work attribution grounded in supplied résumé and inspected CurlQuest source. |
 
 Local file references, anchors and unique IDs passed across three HTML pages. [Exact external-link receipts](checks/integrated-build-2026-11-30.json) retain all statuses, including any transient 503 responses and a single retry. An HTTP 200 on a GitHub URL does not validate a Markdown heading that is added in this same revision. No full accessibility audit, assistive-technology session or cross-browser suite is claimed.
 
+
+## Owner clarification — November 30
+
+Group has not started; status wording updated accordingly. Classmate design praise recorded as owner-reported feedback without inventing a reviewer name, task result or retry. LinkedIn is already present in shared index and résumé; only manual destination verification remains open.
