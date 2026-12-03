@@ -75,3 +75,11 @@ Group has not started; status wording updated accordingly. Classmate design prai
 ## Navigation feedback and placeholder fix — November 30
 
 Accepted owner-reported classmate observation: design is pretty, but there are too many tabs. Portfolio primary links reduced from five to three; career links reduced to four; Project hub provides the checkpoint and documentation links. Outdated career-page placeholders replaced with the actual repository, existing README record, PanicType research and issue #2. Group label is Under construction; implementation remains unstarted. Same-reviewer retry remains pending. This copy/navigation update does not establish new physical-phone or usability results.
+
+
+## Mobile refinement — December 3, 2026
+
+- Passed: all 20 page/viewport combinations (A, B, career, résumé × 320/375/390/768/1440px iframe width) had no document-level horizontal overflow. Browser scrollbar reduced content width by 15px; measured widths were 305/360/375/753/1425px respectively.
+- Visually inspected: narrow portfolio, career and résumé screenshots; readable text and stacked actions retained the burgundy design.
+- Keyboard activation: Enter on Explore my work reached #work.
+- Not run: physical-device/browser testing, a complete fresh keyboard audit, LinkedIn destination review or classmate retry. Earlier receipts remain historical.

@@ -1,0 +1,113 @@
+/* Mobile adaptation informed by IS218 Studio's portfolio brief and responsive theme.
+   Retains the existing burgundy identity and shared A/B content. */
+:root { --phone-gutter: clamp(1rem, 4vw, 1.5rem); }
+img, svg, video { max-width: 100%; height: auto; }
+.hero > *, .section-heading > *, .build-grid > *, .resume-section > *,
+.review-note > *, .project > *, .two > *, .facts > *, .role > * { min-width: 0; }
+a, p, h1, h2, h3, h4, li { overflow-wrap: break-word; }
+a { overflow-wrap: anywhere; }
+.mobile-table-hint { display: none; }
+.career-page .table-wrap:focus-visible { outline: 3px solid #a34868; outline-offset: 4px; }
+@media (max-width: 48rem) {
+  html { scroll-padding-top: 1rem; }
+  body { font-size: 1rem; line-height: 1.65; }
+  .site-header { position: static; display: flex; flex-direction: column; align-items: stretch;
+    padding: 1rem var(--phone-gutter); gap: .75rem; }
+  .site-header .brand { min-height: 2.75rem; align-self: flex-start; }
+  .site-header nav { display: flex; flex-wrap: wrap; gap: .25rem .5rem; margin: 0; }
+  .site-header nav a { min-height: 2.75rem; padding: .5rem .65rem; font-size: 1rem; }
+  .layout-bar { padding: 1rem var(--phone-gutter); gap: .875rem; font-size: .875rem; }
+  .switch { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); width: 100%; gap: .5rem; }
+  .switch button { min-height: 3rem; padding: .625rem .5rem; font-size: .875rem; line-height: 1.4; }
+  .page { padding: 0 var(--phone-gutter); }
+  .hero, .layout-b .hero { display: grid; grid-template-columns: minmax(0,1fr);
+    gap: 1.5rem; padding: 2rem 0; }
+  .layout-b .hero-copy, .layout-b .intro-note { grid-column: auto; grid-row: auto; }
+  h1, .layout-b h1 { font-size: clamp(2.1rem,8.5vw,3.4rem); line-height: 1.12; letter-spacing: -.06rem; }
+  h2 { font-size: clamp(1.8rem,6.5vw,2.5rem); }
+  h3 { font-size: clamp(1.5rem,5.5vw,1.9rem); }
+  .intro { font-size: 1.0625rem; }
+  .intro-note { padding: 1.5rem; }
+  .intro-note h2 { font-size: 2rem; }
+  .note-footer { margin-top: 1.25rem; }
+  section { padding: 2.25rem 0; }
+  .section-heading { display: block; margin-bottom: 1.5rem; }
+  .section-heading > p { max-width: none; }
+  .projects, .layout-b .projects { display: grid; grid-template-columns: minmax(0,1fr); gap: 1.25rem; }
+  .project, .layout-b .project { display: block; width: 100%; margin: 0; }
+  .project-cover, .layout-b .project-cover { min-height: 12rem; padding: 1.5rem; }
+  .project-body, .layout-b .project-body { padding: 1.25rem; }
+  .mini-paper, .layout-b .mini-paper, .type-window, .layout-b .type-window { width: 100%; max-width: 28rem; }
+  .mini-paper b, .layout-b .mini-paper b, .type-window b, .layout-b .type-window b {
+    font-size: clamp(1.35rem,6vw,1.85rem); }
+  .typing-line { white-space: normal; overflow-wrap: anywhere; }
+  .project-meta { display: flex; align-items: flex-start; gap: .5rem; font-size: .875rem; }
+  .badge { font-size: .875rem; white-space: normal; margin: 0; }
+  .project-links { gap: .5rem 1rem; }
+  .project-links a { min-height: 2.75rem; font-size: 1rem; }
+  .project summary { min-height: 2.75rem; font-size: 1rem; line-height: 1.5; padding: .75rem .25rem; }
+  .resume-section, .review-note, .build-grid { grid-template-columns: minmax(0,1fr); gap: 1.25rem; }
+  .resume-card, .build-status { padding: 1.25rem; }
+  .profile-grid, .layout-b .profile-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 1rem; }
+  .profile-card, .layout-b .profile-card { display: block; padding: 1.25rem; min-height: 0; }
+  .profile-card b, .layout-b .profile-card b { margin: .625rem 0; font-size: 1.5rem; }
+  .profile-card span, .profile-card small { font-size: .875rem; }
+  .actions, .build-links { gap: .75rem; }
+  .button { min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center;
+    line-height: 1.45; font-size: 1rem; padding: .75rem 1rem; text-align: center; }
+  .text-link { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .5rem 0; }
+  .small, .eyebrow, .note-footer span { font-size: .875rem; }
+  footer { flex-wrap: wrap; padding: 1.25rem var(--phone-gutter); gap: .75rem; }
+  footer a { min-height: 2.75rem; display: inline-flex; align-items: center; }
+  .resume-page { width: 100%; margin: 1.25rem auto; padding: 0 var(--phone-gutter); }
+  .resume-paper { padding: 1.25rem; }
+  .resume-paper h1 { font-size: clamp(2rem,8vw,3rem); }
+  .resume-paper ul { padding-left: 1.25rem; }
+  .resume-paper h3 { font-size: 1.25rem; }
+  .resume-alert { padding: 1rem; }
+  /* Career research: typography and diagram must fit the phone too. */
+  .career-page nav { position: static; align-items: stretch; flex-direction: column; padding: 1rem var(--phone-gutter); gap: .75rem; }
+  .career-page .logo { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .career-page .links { gap: .25rem .5rem; flex-wrap: wrap; }
+  .career-page .links a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .5rem .25rem; font-size: .9375rem; }
+  .career-page .wrap { padding: 0 var(--phone-gutter); }
+  .career-page .hero { grid-template-columns: minmax(0,1fr); padding: 2rem 0; gap: 1.5rem; }
+  .career-page h1 { font-size: clamp(2.25rem,9vw,3.5rem); line-height: 1.1; letter-spacing: -.07rem; }
+  .career-page .lead { font-size: 1.0625rem; }
+  .career-page .diagram { padding: 1.25rem; min-height: 0; }
+  .career-page .diagram:before { width: 88%; height: auto; aspect-ratio: 1; top: 5%; left: 6%; }
+  .career-page .diagram:after { width: 64%; height: auto; aspect-ratio: 1; top: 18%; left: 18%; }
+  .career-page .node { padding: 1rem; display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; margin-top: 1.25rem; }
+  .career-page .node.alt { margin-left: 0; }
+  .career-page .node b { font-size: 1.5rem; }
+  .career-page .node span, .career-page .path-label, .career-page .diagram small { font-size: .875rem; letter-spacing: 0; }
+  .career-page .strip { flex-wrap: wrap; font-size: .875rem; gap: .5rem 1rem; }
+  .career-page .eyebrow, .career-page .tag, .career-page .status { font-size: .875rem; letter-spacing: .03em; }
+  .career-page .section-head { display: block; }
+  .career-page .section-head p { max-width: none; }
+  .career-page .two, .career-page .facts, .career-page .stories { display: grid; grid-template-columns: minmax(0,1fr); gap: 1.25rem; }
+  .career-page .panel, .career-page .stories .panel, .career-page .dark { padding: 1.25rem; }
+  .career-page .question { font-size: 1.5rem; }
+  .career-page .role { grid-template-columns: minmax(0,1fr); gap: .5rem; }
+  .career-page .number { display: none; }
+  .career-page .role-top { display: block; }
+  .career-page .role-top > a { min-height: 2.75rem; display: inline-flex; align-items: center; }
+  .career-page .role summary, .career-page summary { font-size: 1rem; line-height: 1.5; min-height: 2.75rem; padding: .75rem .25rem; }
+  .career-page .facts strong, .career-page .facts p, .career-page .stories p, .career-page .muted { font-size: 1rem; }
+  .career-page .status { white-space: normal; display: inline-block; }
+  .career-page .btn { min-height: 2.75rem; font-size: 1rem; padding: .75rem 1rem; margin-top: .75rem; line-height: 1.5; }
+  .career-page .mobile-table-hint { display: block; font-size: .875rem; color: #715e66; }
+  .career-page .table-wrap { max-width: 100%; overflow-x: auto; overscroll-behavior-inline: contain; }
+  .career-page table { min-width: 38rem; font-size: 1rem; }
+  .career-page th, .career-page td { padding: 1rem; font-size: 1rem; }
+  .career-page th { font-size: .875rem; }
+  .career-page .step { grid-template-columns: 2rem minmax(0,1fr); }
+}
+@media (max-width: 30rem) {
+  .actions, .build-links { display: grid; grid-template-columns: minmax(0,1fr); }
+  .actions .button, .build-links .button { width: 100%; }
+  .site-header nav { justify-content: space-between; }
+  .site-header nav a { padding-inline: .375rem; }
+  .career-page .hero .btn { display: block; width: 100%; margin-right: 0; text-align: center; }
+}
+@media print { .mobile-table-hint { display: none !important; } }

@@ -241,3 +241,13 @@ Replaced draft placeholders using the owner-supplied résumé. Added LinkedIn to
 **Group label:** changed to **Under construction**, at the owner's request. Descriptive text still says group implementation has not begun; no completed contribution or build is claimed.
 
 **Verification / next:** source links and labels checked; publication verified separately. Ask the same classmate to find a project, résumé and profile with the simplified navigation, record their observed result, then close a resolved issue only after their retry. No retry result is invented.
+
+## Mobile refinement — December 3, 2026
+
+Changed: added a shared responsive stylesheet to the portfolio, career research and résumé. Narrow screens use stacked sections, larger navigation/action targets, wrapping text, and a locally scrollable research comparison table. The burgundy identity and both presentation options are retained.
+
+Course guidance reviewed: [portfolio brief](https://github.com/kaw393939/is218-studio/blob/main/docs/projects/portfolio.md) and [course theme CSS](https://github.com/kaw393939/is218-studio/blob/main/docs/.vitepress/theme/custom.css). Adapted single-column narrow layouts and zero-minimum grid sizing to this site's own design; no example student claims were copied.
+
+Checked: browser iframe viewports at 320, 375, 390, 768 and 1440 CSS pixels for portfolio A, portfolio B, career and résumé (20 combinations). Each loaded document's scroll width equaled its client width. Screenshots inspected for narrow portfolio, career and résumé pages. Enter on Explore my work reached #work.
+
+Next: owner tests a physical phone and asks the classmate to retry finding work, résumé and profiles. This viewport check does not replace that review.
