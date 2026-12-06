@@ -251,3 +251,23 @@ Course guidance reviewed: [portfolio brief](https://github.com/kaw393939/is218-s
 Checked: browser iframe viewports at 320, 375, 390, 768 and 1440 CSS pixels for portfolio A, portfolio B, career and résumé (20 combinations). Each loaded document's scroll width equaled its client width. Screenshots inspected for narrow portfolio, career and résumé pages. Enter on Explore my work reached #work.
 
 Next: owner tests a physical phone and asks the classmate to retry finding work, résumé and profiles. This viewport check does not replace that review.
+
+## Improve and Hand Off
+
+Updated December 6, 2026. Continue this record; earlier entries are historical.
+
+- Direct section: https://ab2855.github.io/IS218-Portfolio/#improve-and-hand-off
+- [Current site source](dist/index.html) · [Repository](https://github.com/ab2855/IS218-Portfolio) · [Relevant review issue](https://github.com/ab2855/IS218-Portfolio/issues/2) · [Checks](CHECKS.md#improve-and-hand-off--december-6-2026)
+- [PanicType setup/evidence](https://ab2855.github.io/IS218-Game/integrated.html#integrated-build) · [Bench & Bolt slice](https://github.com/ab2855/IS218_GroupCustomer/blob/main/PROJECT-RECORD.md#first-working-slice)
+
+**Changed:** PanicType is now the hero and first card, as Ashlee chose. Updated its outdated plan-only description from current repository evidence: local Flask/SQLite game, guest practice, saved account scores and private history. Bench & Bolt now links the real queue prototype, storage/status code, four tests and team record; it remains under construction. Added NSBE Programs Chair leadership content already supported by the supplied résumé and owner confirmation. Added PanicType to the résumé draft. No headshot/event image was retrieved: the supplied LinkedIn URL leads to a sign-in wall and secure sign-in was declined. Owner-uploaded photos remain needed; no substitute identity or event images were used.
+
+**Reader/design:** internship recruiter. Choose A project cards for scanning and retain B as a lightweight same-content comparison. Three primary navigation links and one hub answer the reported classmate concern about excessive tabs. The accepted navigation revision is [b7a5be4](https://github.com/ab2855/IS218-Portfolio/commit/b7a5be4d5ff5673c864b66fda5ad49a35a848651). Featured links now lead to PanicType case study and setup directly.
+
+**Attribution:** Ashlee supplied the creative concept, requested guest mode/paragraph input and chose branding/featured work. AI assisted implementation and checks. For Bench & Bolt, Ashlee is assigned queue/storage/status work and Olu the staff form. The current team record explicitly says Codex built/tested the CLI starter and personal build/check and teammate review remain unconfirmed. Do not convert assignments into completed personal work. Maya Chen is a simulated customer. NSBE role/responsibilities are owner-provided; no measured impact or endorsement is claimed.
+
+**Checked:** see the December 6 receipt. PanicType's linked 26 server/four browser result is a historical November 30 check, not a fresh run. Both project repositories and records were read for the case-study update. LinkedIn photo/profile content could not be inspected beyond its sign-in wall. Course portfolio brief was read through its original GitHub source; private Canvas pages could not be retrieved, so the owner-supplied checkpoint prompt governs this update.
+
+**Reviewer task:** Find PanicType, then Bench & Bolt. Explain Ashlee's assigned part and what actually exists. Open the supporting code, résumé, GitHub and LinkedIn without coaching; identify one confusing step. The original classmate should also retry the earlier affected navigation task: find a project, résumé and profile. Record date/version, observation, accepted fix, code/check link and actual same-task retry in issue #2. No reviewer retry has happened; leave the issue open.
+
+**Next:** owner supplies headshot/NSBE photos, confirms personal team work/checks with Olu, tests a physical phone and gets a real classmate retry. Update this same group case study as the team finishes. Keep full career reflection in private Canvas. Reuse this section for the December 7 or 10 demo.

@@ -49,3 +49,8 @@ Paterson, NJ · July 2017–Present
 
 ---
 Public draft adapted from the résumé supplied by Ashlee on November 19, 2026. Phone number and email omitted from this public version. Employment, skills and experience are owner-provided, not independently verified. Original uploaded PDF has not been published.
+
+
+## Current creative project — December 6 update
+
+PanicType: supplied the typing-horror concept and requested guest practice, wrapping paragraph input and quicker optional effects. Python/Flask, SQLite and JavaScript implementation and tests were AI-assisted. Local app setup and evidence: https://ab2855.github.io/IS218-Game/integrated.html#integrated-build . Repository: https://github.com/ab2855/IS218-Game .

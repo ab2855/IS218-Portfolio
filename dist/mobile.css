@@ -111,3 +111,6 @@ a { overflow-wrap: anywhere; }
   .career-page .hero .btn { display: block; width: 100%; margin-right: 0; text-align: center; }
 }
 @media print { .mobile-table-hint { display: none !important; } }
+
+/* Improve and Hand Off: feature one project without duplicating case-study content. */
+.anchor-alias{display:block;scroll-margin-top:120px}.feature-preview{background:#422232;color:#fff0f5}.feature-preview .eyebrow,.feature-preview p,.feature-preview .note-footer span{color:#f0d3df}.race-illustration{border:1px solid #b87991;padding:24px;background:#592b40}.race-illustration>span{font: .875rem monospace}.race-illustration h2{font-size:clamp(2rem,4vw,3.5rem);color:#fff0f5;margin:18px 0}.race-track{height:12px;background:#2c1721;border:1px solid #c08ca2}.race-track i{display:block;width:64%;height:100%;background:#e8b1c7}.race-illustration p{font:.875rem/1.5 monospace}.leadership-section{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.leadership-card{padding:30px;background:#eee0e5;border:1px solid #d9c2cc}.feature-preview .note-footer{border-color:#b87991}.layout-b .feature-preview{background:#422232}.layout-b .race-illustration h2{color:#fff0f5}@media(max-width:48rem){.leadership-section{grid-template-columns:1fr;gap:20px}.leadership-card{padding:22px}.featured-hero h1{font-size:clamp(2.25rem,8.5vw,3.4rem)}}

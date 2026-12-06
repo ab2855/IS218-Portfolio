@@ -83,3 +83,13 @@ Accepted owner-reported classmate observation: design is pretty, but there are t
 - Visually inspected: narrow portfolio, career and résumé screenshots; readable text and stacked actions retained the burgundy design.
 - Keyboard activation: Enter on Explore my work reached #work.
 - Not run: physical-device/browser testing, a complete fresh keyboard audit, LinkedIn destination review or classmate retry. Earlier receipts remain historical.
+
+## Improve and Hand Off — December 6, 2026
+
+- Passed local static check across index, career and résumé: local asset/file links, fragments and duplicate IDs. Zero errors. Temporary QA page removed before packaging.
+- Desktop browser iframe rendering: portfolio A, B and résumé at outer widths 320/390/768/1440px; all 12 loaded combinations had document clientWidth equal to scrollWidth (305/375/753/1425px after scrollbar). This is not a physical-phone test.
+- Enter activated Explore PanicType. Enter on both PanicType and Bench & Bolt summaries opened both disclosures. At usable 375px width, expanded content still had scrollWidth=clientWidth=375.
+- Inspected narrow expanded PanicType screenshot and page accessibility/DOM output for the new hub, group evidence, leadership, résumé and profile links. A role-based summary selector initially failed; using the observed native summary elements succeeded. No app defect inferred from that selector failure.
+- Read current PanicType README, integrated evidence and project record, plus Bench & Bolt source, tests and project record. Existing game and group test receipts are historical; neither application's test suite was rerun for this portfolio content change.
+- LinkedIn's exact owner-supplied profile URL redirected to an authentication wall. No profile photo or NSBE event photo was downloaded; no image-based identity or endorsement claim was made.
+- Not run: physical-device test, complete fresh keyboard audit, human reviewer retry, independent verification of owner résumé/NSBE claims. Canvas-only content remains inaccessible.
