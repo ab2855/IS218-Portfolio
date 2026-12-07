@@ -109,3 +109,7 @@ Source audit passed across every public HTML page: Project links & review status
 ## Professor-feedback demo update
 
 Passed: only two project articles, no image elements on the homepage, Let's Connect with three professional links, local file/fragment checks, race.js and browser model syntax. Bench & Bolt model tests passed valid input, rejected blank/unsupported/overlong input, invalid Pending review → Completed, accepted/completed handoff and serialized persistence. Browser walkthrough created Rider Demo, rejected direct completion, accepted/completed it and retained the Completed handoff after reload. The owner screen is simulated; browser storage is not a server permission boundary. No teammate/classmate retry, real-phone check, hosted account persistence or shared customer/owner database is claimed. PanicType hosted guest gameplay is checked separately after publication.
+
+## Reference-inspired retro styling
+
+Browser viewport checks: A/B portfolio, résumé, career and Course Record at 320, 390, 768 and 1440px iframe widths. All 20 loaded documents had scrollWidth equal to clientWidth (305/375/753/1425px after scrollbar). Inspected desktop and narrow homepage screenshots; shortened overflowing titlebar text through CSS ellipsis after the narrow inspection. Retained focus styles, reduced-motion behavior and print rules. No new real-phone or reviewer-retry claim.
