@@ -97,3 +97,7 @@ Accepted owner-reported classmate observation: design is pretty, but there are t
 ## Supplied portrait — December 7, 2026
 
 Original WebP copied unchanged into site assets. Desktop browser screenshot verified introductory portrait framing and full leadership photo; both images loaded. Descriptive alt text and intrinsic dimensions supplied. Responsive CSS constrains the photo to its container. No fresh physical-phone test or classmate retry was performed for this photo update.
+
+## Portfolio / Course Record separation
+
+Passed local file/fragment/duplicate-ID checks across four HTML pages, with legacy homepage fragments explicitly handled by the redirect script. Confirmed the three course-only headings are absent from the homepage and retained on Course Record. JavaScript syntax passed. Browser checked keyboard Enter into Course Record, return to Portfolio, the old #improve-and-hand-off redirect and the new homepage screenshot. No fresh physical-phone or classmate retry was performed.

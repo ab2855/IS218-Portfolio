@@ -276,3 +276,10 @@ Updated December 6, 2026. Continue this record; earlier entries are historical.
 ## Owner portrait — December 7, 2026
 
 Added Ashlee’s supplied photo beside the introduction and in the NSBE leadership section. The original WebP is retained unchanged; CSS frames the introductory portrait and the leadership section shows the complete photo. PanicType remains the featured project. Photo supplied directly by the owner, not retrieved from LinkedIn. No event name/date or additional accomplishment is inferred.
+
+
+## Portfolio and Course Record tabs
+
+Separated the professional homepage from course documentation at the owner’s request. Portfolio retains PanicType, the headshot, current case studies, NSBE, résumé and profiles. Course Record contains Improve and Hand Off, accepted feedback, reviewer tasks, layout comparison and check links. This continues the same GitHub record and issue.
+
+Current direct submission: https://ab2855.github.io/IS218-Portfolio/course-record.html#improve-and-hand-off . Earlier homepage checkpoint/review hashes redirect to the matching course-record section. Private reflection stays in Canvas.
