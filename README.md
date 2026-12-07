@@ -271,3 +271,8 @@ Updated December 6, 2026. Continue this record; earlier entries are historical.
 **Reviewer task:** Find PanicType, then Bench & Bolt. Explain Ashlee's assigned part and what actually exists. Open the supporting code, résumé, GitHub and LinkedIn without coaching; identify one confusing step. The original classmate should also retry the earlier affected navigation task: find a project, résumé and profile. Record date/version, observation, accepted fix, code/check link and actual same-task retry in issue #2. No reviewer retry has happened; leave the issue open.
 
 **Next:** owner supplies headshot/NSBE photos, confirms personal team work/checks with Olu, tests a physical phone and gets a real classmate retry. Update this same group case study as the team finishes. Keep full career reflection in private Canvas. Reuse this section for the December 7 or 10 demo.
+
+
+## Owner portrait — December 7, 2026
+
+Added Ashlee’s supplied photo beside the introduction and in the NSBE leadership section. The original WebP is retained unchanged; CSS frames the introductory portrait and the leadership section shows the complete photo. PanicType remains the featured project. Photo supplied directly by the owner, not retrieved from LinkedIn. No event name/date or additional accomplishment is inferred.

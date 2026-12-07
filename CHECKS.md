@@ -93,3 +93,7 @@ Accepted owner-reported classmate observation: design is pretty, but there are t
 - Read current PanicType README, integrated evidence and project record, plus Bench & Bolt source, tests and project record. Existing game and group test receipts are historical; neither application's test suite was rerun for this portfolio content change.
 - LinkedIn's exact owner-supplied profile URL redirected to an authentication wall. No profile photo or NSBE event photo was downloaded; no image-based identity or endorsement claim was made.
 - Not run: physical-device test, complete fresh keyboard audit, human reviewer retry, independent verification of owner résumé/NSBE claims. Canvas-only content remains inaccessible.
+
+## Supplied portrait — December 7, 2026
+
+Original WebP copied unchanged into site assets. Desktop browser screenshot verified introductory portrait framing and full leadership photo; both images loaded. Descriptive alt text and intrinsic dimensions supplied. Responsive CSS constrains the photo to its container. No fresh physical-phone test or classmate retry was performed for this photo update.
