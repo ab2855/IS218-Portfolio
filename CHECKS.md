@@ -105,3 +105,7 @@ Passed local file/fragment/duplicate-ID checks across four HTML pages, with lega
 ## Career review cleanup
 
 Source audit passed across every public HTML page: Project links & review status, Reader task and Reviewer task occur only in Course Record. Career review content preserved under #career-review. JavaScript syntax passed. No new physical-phone or peer retry is claimed.
+
+## Professor-feedback demo update
+
+Passed: only two project articles, no image elements on the homepage, Let's Connect with three professional links, local file/fragment checks, race.js and browser model syntax. Bench & Bolt model tests passed valid input, rejected blank/unsupported/overlong input, invalid Pending review → Completed, accepted/completed handoff and serialized persistence. Browser walkthrough created Rider Demo, rejected direct completion, accepted/completed it and retained the Completed handoff after reload. The owner screen is simulated; browser storage is not a server permission boundary. No teammate/classmate retry, real-phone check, hosted account persistence or shared customer/owner database is claimed. PanicType hosted guest gameplay is checked separately after publication.

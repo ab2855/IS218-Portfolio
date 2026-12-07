@@ -287,3 +287,7 @@ Current direct submission: https://ab2855.github.io/IS218-Portfolio/course-recor
 ## Career review material moved to Course Record
 
 Removed the career page's complete review section, including Project links & review status, partner task, checks and submission notes. Retained that material in Course Record under #career-review. Career navigation now links the portfolio and Course Record directly; old career #review URLs redirect to the preserved record. Audited every public HTML page: review/task headings remain only in Course Record. Ordinary project/demo/repository links remain available beside the professional case studies.
+
+## Professor-feedback notes implemented
+
+Only PanicType and Bench & Bolt remain as homepage project articles. Removed the headshot/photo displays, added a short About Me under Ashlee's name, and changed the contact area to Let's Connect with LinkedIn, GitHub and résumé. Career research remains accessible from the footer and Course Record. PanicType links to hosted browser guest play with a How to Play dialog; its Python account/history application remains separate. Bench & Bolt links a hosted customer/owner browser demo with fictional records stored on that browser. The simulated owner screen is not a protected staff account and records are not shared between devices. No backend-hosting claim is made. Original source, team attribution, pending human review and server workflows remain documented.
