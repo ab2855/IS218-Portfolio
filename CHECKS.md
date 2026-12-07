@@ -101,3 +101,7 @@ Original WebP copied unchanged into site assets. Desktop browser screenshot veri
 ## Portfolio / Course Record separation
 
 Passed local file/fragment/duplicate-ID checks across four HTML pages, with legacy homepage fragments explicitly handled by the redirect script. Confirmed the three course-only headings are absent from the homepage and retained on Course Record. JavaScript syntax passed. Browser checked keyboard Enter into Course Record, return to Portfolio, the old #improve-and-hand-off redirect and the new homepage screenshot. No fresh physical-phone or classmate retry was performed.
+
+## Career review cleanup
+
+Source audit passed across every public HTML page: Project links & review status, Reader task and Reviewer task occur only in Course Record. Career review content preserved under #career-review. JavaScript syntax passed. No new physical-phone or peer retry is claimed.

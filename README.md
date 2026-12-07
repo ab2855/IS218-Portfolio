@@ -283,3 +283,7 @@ Added Ashlee’s supplied photo beside the introduction and in the NSBE leadersh
 Separated the professional homepage from course documentation at the owner’s request. Portfolio retains PanicType, the headshot, current case studies, NSBE, résumé and profiles. Course Record contains Improve and Hand Off, accepted feedback, reviewer tasks, layout comparison and check links. This continues the same GitHub record and issue.
 
 Current direct submission: https://ab2855.github.io/IS218-Portfolio/course-record.html#improve-and-hand-off . Earlier homepage checkpoint/review hashes redirect to the matching course-record section. Private reflection stays in Canvas.
+
+## Career review material moved to Course Record
+
+Removed the career page's complete review section, including Project links & review status, partner task, checks and submission notes. Retained that material in Course Record under #career-review. Career navigation now links the portfolio and Course Record directly; old career #review URLs redirect to the preserved record. Audited every public HTML page: review/task headings remain only in Course Record. Ordinary project/demo/repository links remain available beside the professional case studies.
