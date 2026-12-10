@@ -61,3 +61,7 @@ a{color:#5c4c2b}a:hover{color:#3e5638}
 .nsbe-pixel-logo{display:block;width:140px;height:auto;max-width:100%;margin:0 0 20px;image-rendering:pixelated}
 
 .leadership-heading{display:flex;align-items:center;justify-content:space-between;gap:20px}.leadership-heading .nsbe-pixel-logo{width:170px;margin:0;flex:0 0 auto}.leadership-heading h2{margin:0}@media(max-width:600px){.leadership-heading .nsbe-pixel-logo{width:115px}}
+
+/* Large chapter mark placed directly beside the leadership statement. */
+.leadership-identity{display:flex;align-items:center;gap:8px}.leadership-identity h2{flex:1;min-width:0;margin:0}.leadership-identity .nsbe-pixel-logo{width:clamp(160px,22vw,300px);max-width:50%;height:auto;margin:0;flex:0 0 auto;transform:scale(1.15);transform-origin:center}.leadership-heading{justify-content:flex-start}
+@media(max-width:600px){.leadership-identity{gap:8px}.leadership-identity .nsbe-pixel-logo{width:45%;max-width:190px;transform:none}.leadership-identity h2{font-size:1.45rem}}
