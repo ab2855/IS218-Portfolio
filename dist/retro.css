@@ -45,3 +45,14 @@ a{color:#5c4c2b}a:hover{color:#3e5638}
 .hero .owner-heading .owner-name{margin:0;min-width:0}
 .pixel-doll{width:50px;height:138px;flex:0 0 auto;object-fit:contain;image-rendering:pixelated;pointer-events:none}
 @media(max-width:600px){.owner-heading{gap:12px}.pixel-doll{width:36px;height:auto}.hero .owner-heading .owner-name{font-size:clamp(1.6rem,7vw,2.2rem)}}
+
+/* Personal introduction: favorites, résumé skills and original doll. */
+.hero .owner-name{font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.1;margin:10px 0 20px}
+.personal-about{margin:24px 0}.personal-about h2{font-size:1.2rem;letter-spacing:0;margin-bottom:12px}
+.personal-favorites{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0 0 16px}.personal-favorites div{min-width:0}.personal-favorites dt{font-weight:bold;font-size:.9rem}.personal-favorites dd{margin:0}.personal-about p{font-size:.95rem}
+.intro-note.doll-preview,.layout-b .intro-note.doll-preview{background:#e7eddb;color:var(--ink);border:2px solid var(--ink);box-shadow:5px 5px 0 #a99877;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;grid-column:auto;grid-row:auto}
+.doll-preview .eyebrow{color:#4c5737}.doll-stage{display:grid;place-items:center;min-height:300px;width:100%;margin:16px 0;background:linear-gradient(#ffffff66 1px,transparent 1px),linear-gradient(90deg,#ffffff66 1px,transparent 1px);background-size:16px 16px}
+.doll-preview .pixel-doll{width:100px;height:276px;max-width:100%;object-fit:contain;image-rendering:pixelated}
+.doll-preview .doll-caption{color:#514833;font-size:.9rem;margin:0}
+.featured-ribbon{margin:0;padding:10px 16px;background:#e5c568;color:#3e3025;font:bold .95rem 'Courier New',monospace;border-bottom:2px solid var(--ink)}
+@media(max-width:600px){.doll-stage{min-height:240px}.doll-preview .pixel-doll{width:84px;height:232px}.hero .owner-name{font-size:2.2rem}}
