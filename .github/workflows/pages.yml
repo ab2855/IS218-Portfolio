@@ -22,5 +22,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Wait for uploaded Pages artifact metadata
+        run: sleep 15
       - uses: actions/deploy-pages@v4
         id: deployment
