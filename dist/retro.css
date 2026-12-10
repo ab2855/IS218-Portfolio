@@ -56,3 +56,6 @@ a{color:#5c4c2b}a:hover{color:#3e5638}
 .doll-preview .doll-caption{color:#514833;font-size:.9rem;margin:0}
 .featured-ribbon{margin:0;padding:10px 16px;background:#e5c568;color:#3e3025;font:bold .95rem 'Courier New',monospace;border-bottom:2px solid var(--ink)}
 @media(max-width:600px){.doll-stage{min-height:240px}.doll-preview .pixel-doll{width:84px;height:232px}.hero .owner-name{font-size:2.2rem}}
+
+.featured-ribbon{font-size:1.1rem;letter-spacing:1px;text-transform:uppercase}
+.nsbe-pixel-logo{display:block;width:140px;height:auto;max-width:100%;margin:0 0 20px;image-rendering:pixelated}
